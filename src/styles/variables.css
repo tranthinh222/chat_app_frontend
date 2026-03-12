@@ -1,0 +1,9 @@
+:root {
+  --bg: #ffffff; --bg-sidebar: #f7f7f8; --bg-hover: #efefef; --bg-active: #e8e8ea;
+  --bubble-out: #007aff; --bubble-in: #e9e9eb; --text-out: #ffffff; --text-in: #1c1c1e;
+  --text-1: #1c1c1e; --text-2: #8e8e93; --text-3: #aeaeb2; --border: #e5e5ea;
+  --green: #34c759; --yellow: #ff9f0a; --blue: #007aff;
+  --r-bubble: 18px; --r-sm: 10px; --r-md: 12px; --r-lg: 16px;
+  --sp-xs: 4px; --sp-sm: 8px; --sp-md: 12px; --sp-lg: 16px; --sp-xl: 20px;
+  --sidebar-width: 320px;
+}
